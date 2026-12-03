@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: Apache-2.0
+// SPDX-License-Identifier: GPL-3.0-or-later
 //! SigmaOS-system-feature-61: system feature 61 component model.
 //!
 //! Real implementation: features, events, validation, deterministic storage.
